@@ -1,6 +1,6 @@
 # Simple Voice Bot
 
-A minimal, real-time voice assistant built with [Pipecat](https://pipecat.ai) and [Gemini Live](https://ai.google.dev/gemini-api/docs/live). Talk to it in your browser — sub-second responses, natural interruptions, ~50 lines of code.
+A minimal, real-time voice assistant built with [Pipecat](https://pipecat.ai) and [Gemini Live](https://ai.google.dev/gemini-api/docs/live). Talk to it in your browser — sub-second responses, natural interruptions, ~100 lines of code.
 
 ## What this is
 
